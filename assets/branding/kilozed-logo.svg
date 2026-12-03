@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="127mm"
+   height="16.933332mm"
+   viewBox="0 0 127 16.933332"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="kilozed-logo.svg"
+   inkscape:version="1.3.2 (091e20e, 2023-11-25)"
+   inkscape:export-filename="../../../../../../Documents/develop.nosync/kilozed/assets/images/kilozed-logo.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.9223666"
+     inkscape:cx="217.44032"
+     inkscape:cy="64.763923"
+     inkscape:window-width="1704"
+     inkscape:window-height="1036"
+     inkscape:window-x="0"
+     inkscape:window-y="43"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-30.203324,-51.024276)">
+    <path
+       d="m 155.23044,56.62921 v -3.488268 h -0.88053 l -1.02447,2.650068 -1.0414,-2.650068 h -0.889 v 3.488268 h 0.57573 v -2.912534 h 0.0169 l 1.143,2.912534 h 0.36407 l 1.143,-2.912534 h 0.0169 v 2.912534 z m -4.5466,-3.022601 v -0.465667 h -2.76014 v 0.465667 h 1.0922 v 3.022601 h 0.57574 v -3.022601 z"
+       id="text2"
+       style="font-size:8.46667px;font-family:'Helvetica Neue';-inkscape-font-specification:'Helvetica Neue';fill:#000000;stroke-width:0.1778;fill-opacity:1"
+       inkscape:label="TM"
+       aria-label="™" />
+    <path
+       id="path9"
+       style="font-size:16.9333px;font-family:ZX81;-inkscape-font-specification:ZX81;display:inline;fill:#000000;stroke-width:0.1778;fill-opacity:1"
+       d="m 132.64668,53.140942 v 12.7 h 8.40052 v -2.116666 h 2.0836 v -2.10013 h 2.08359 v -4.266407 h -2.08359 v -2.10013 h -2.0836 v -2.116667 z m 2.14974,2.133204 h 6.18464 v 2.116666 h 2.08359 v 4.200261 h -2.08359 v 2.116666 h -6.18464 z"
+       inkscape:label="D" />
+    <path
+       style="font-size:16.9333px;font-family:ZX81;-inkscape-font-specification:ZX81;display:inline;fill:#000000;stroke-width:0.1778;fill-opacity:1"
+       d="m 128.48763,55.274188 v -2.133199 h -12.56768 v 12.699975 h 12.56768 v -2.133199 h -10.41794 v -4.200252 h 8.33435 v -2.149736 h -8.33435 v -2.083589 z"
+       id="path8"
+       inkscape:label="E" />
+    <path
+       style="font-size:16.9333px;font-family:ZX81;-inkscape-font-specification:ZX81;display:inline;fill:#000000;stroke-width:0.1778;fill-opacity:1"
+       d="m 105.51027,61.624175 v -2.116662 h 2.08359 V 57.39085 h 2.08359 v -2.116662 h 2.08359 V 53.140989 H 99.193358 v 2.133199 h 8.334362 v 2.083589 h -2.08359 v 2.116663 h -2.08359 v 2.116662 h -2.08359 v 2.116663 h -2.083592 v 2.133199 h 12.567682 v -2.133199 h -8.33436 v -2.08359 z"
+       id="path7"
+       inkscape:label="Z" />
+    <path
+       id="path5"
+       style="font-size:16.9333px;font-family:ZX81;-inkscape-font-specification:ZX81;display:inline;fill:#000000;stroke-width:0.1778;fill-opacity:1"
+       d="m 84.550395,53.140942 v 2.116667 h -2.083594 v 8.466667 h 2.083594 v 2.116666 h 8.400521 v -2.116666 h 2.083593 v -8.466667 h -2.083593 v -2.116667 z m 0.06615,2.133204 h 8.268229 v 8.433593 h -8.268229 z"
+       inkscape:label="O" />
+    <path
+       style="font-size:16.9333px;font-family:ZX81;-inkscape-font-specification:ZX81;display:inline;fill:#000000;stroke-width:0.1778;fill-opacity:1"
+       d="M 67.889903,63.707765 V 53.140989 h -2.149735 v 12.699975 h 12.567683 v -2.133199 z"
+       id="path4"
+       inkscape:label="L" />
+    <path
+       style="font-size:16.9333px;font-family:ZX81;-inkscape-font-specification:ZX81;display:inline;fill:#000000;stroke-width:0.1778;fill-opacity:1"
+       d="m 57.414077,55.274188 h 4.167179 V 53.140989 H 51.097162 v 2.133199 h 4.16718 v 8.433577 h -4.16718 v 2.133199 h 10.484094 v -2.133199 h -4.167179 z"
+       id="path3"
+       inkscape:label="I" />
+    <path
+       id="path2"
+       style="font-size:16.9333px;font-family:ZX81;-inkscape-font-specification:ZX81;display:inline;fill:#000000;stroke-width:0.1778;fill-opacity:1"
+       d="M 30.203324,51.024276 V 67.957609 H 46.929952 V 51.024276 Z m 2.083594,2.116666 h 2.14974 v 4.216797 h 4.101041 v -2.10013 h 2.083594 v -2.116667 h 2.14974 v 2.133204 h -2.083594 v 2.116666 h -2.083594 v 2.083594 h 2.083594 v 2.116667 h 2.083594 v 2.116666 h 2.083593 v 2.133203 h -2.149739 v -2.116666 h -2.083594 v -2.10013 h -2.083594 v -2.116667 h -4.101041 v 6.333463 h -2.14974 z"
+       inkscape:label="K-inverse" />
+  </g>
+</svg>
