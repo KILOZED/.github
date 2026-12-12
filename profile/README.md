@@ -5,8 +5,6 @@
     width="400"
   >
 </p>
-# KILOZED
-
 An open-source hardware reimagining of the Sinclair ZX81 and Timex Sinclair 1000.
 
 KILOZED brings classic computing hardware into a modern, customizable platform while preserving the character of the original machines.
