@@ -29,3 +29,15 @@ Our objective is to make these designs available to the retrocomputing community
 ## Development Status
 
 KILOZED is under active development. Design files, manufacturing resources, and documentation will be published as they become available.
+
+## Contributing
+
+Contributions are welcome. See the [contribution guidelines](https://github.com/KILOZED/.github/blob/main/CONTRIBUTING.md) and [code of conduct](https://github.com/KILOZED/.github/blob/main/CODE_OF_CONDUCT.md).
+
+## License and Trademarks
+
+KILOZED hardware designs and documentation are licensed under the [CERN Open Hardware Licence Version 2 — Strongly Reciprocal](https://gitlab.com/ohwr/project/cernohl/-/wikis/Documents/CERN-OHL-version-2) (`CERN-OHL-S-2.0`). Each repository contains the complete license text.
+
+The license does not grant any rights to the KILOZED name or logo.
+
+Copyright 2026 Code Surfer LLC and KILOZED contributors.

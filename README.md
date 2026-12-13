@@ -5,9 +5,13 @@ This repository contains organization-level resources and shared community guide
 ## Repository Structure
 
 - `profile/` — Public-facing GitHub organization profile.
-- `assets/` — Shared branding and graphical assets, when added.
+- `assets/` — Shared branding and graphical assets.
+- `ISSUE_TEMPLATE/` — Default issue forms.
+- `CONTRIBUTING.md` — Default contribution guidelines.
+- `CODE_OF_CONDUCT.md` — Code of conduct.
+- `PULL_REQUEST_TEMPLATE.md` — Default pull request template.
 
-Additional organization-wide contribution guidelines, community policies, and repository templates will be maintained here as the project evolves.
+GitHub applies the default community files to every repository in the organization that does not provide its own.
 
 ## Links
 
