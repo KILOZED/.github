@@ -32,7 +32,7 @@ KILOZED is under active development. Design files, manufacturing resources, and 
 
 ## Contributing
 
-Contributions are welcome. Ideas for new features go in [Ideas for KILOZED E](https://github.com/KILOZED/mechanical/issues/8). See the [contribution guidelines](https://github.com/KILOZED/.github/blob/main/CONTRIBUTING.md) and [code of conduct](https://github.com/KILOZED/.github/blob/main/CODE_OF_CONDUCT.md).
+Contributions are welcome. Ideas for new features go in [Ideas for KILOZED-E](https://github.com/KILOZED/mechanical/issues/8). See the [contribution guidelines](https://github.com/KILOZED/.github/blob/main/CONTRIBUTING.md) and [code of conduct](https://github.com/KILOZED/.github/blob/main/CODE_OF_CONDUCT.md).
 
 ## License and Trademarks
 

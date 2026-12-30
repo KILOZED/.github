@@ -6,7 +6,7 @@ Thank you for your interest in KILOZED. This guide applies to all repositories i
 
 - Report design, fit, or print problems and documentation errors through the repository's issues.
 - Suggest improvements through issues before starting substantial work, so the change can be discussed first.
-- Suggest new features for KILOZED E in the pinned [Ideas for KILOZED E](https://github.com/KILOZED/mechanical/issues/8) issue. KILOZED keeps its current design; see [Design Scope](https://github.com/KILOZED/system/blob/main/docs/product-architecture.md#design-scope).
+- Suggest new features for KILOZED-E in the pinned [Ideas for KILOZED-E](https://github.com/KILOZED/mechanical/issues/8) issue. KILOZED keeps its current design; see [Design Scope](https://github.com/KILOZED/system/blob/main/docs/product-architecture.md#design-scope).
 - Submit corrections and improvements through pull requests.
 
 ## Engineering Standards
